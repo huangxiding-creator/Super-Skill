@@ -1,9 +1,9 @@
 ---
 name: super-skill
-description: V4.2 idea→product factory: raw idea → 10× proposal → approval gate → 14-phase autonomous dev. Two-Shoulders: GitHub OSS research × closed-source reverse (REA/ReArk/Craft). GEP, hooks, 49 skills.
+description: V4.1 idea→product factory + AI-mastery-7 (Boris Cherny): raw idea → 10× proposal → approval gate → 14-phase autonomous dev. GEP self-evolution, hooks, 48 skills.
 ---
 
-# Super-Skill V4.2: Idea→Product Factory
+# Super-Skill V4.1: Idea→Product Factory
 
 ## Core Philosophy
 
@@ -16,8 +16,6 @@ description: V4.2 idea→product factory: raw idea → 10× proposal → approva
 **复利原则 (Compounding, constitution C0)**: what separates teams is not how much AI does today, but whether today's corrections, judgments, and failures make tomorrow better — 把一次成功变成可重复的方法，把一次失败变成不会再犯的约束，把一次纠正变成所有人可复用的判断；最顶级模式 = 通过迭代循环实现螺旋上升.
 
 **缝合怪原则 (Stitching-Monster, 任鑫《AI原生组织转型》)**: 单环节世界最优 ≠ 生产级产品——成败在**缝合处**：用世界最好零件 (C4) × **显式交接契约** (上游 DoD 产出+验收+实测 → 下游准入闸门；单位/格式/语义显式——火星气候轨道器死于隐式单位制) × **整机生产级跑通** (C10/C12)。瓶颈在协调不在任务：优化非瓶颈 = 零贡献 (阿姆达尔定律——"所有的贡献都会被瓶颈吃掉")；"理想的交接是没有交接"——同一中央对象自动传导 — [references/stitching-monster.md](references/stitching-monster.md)
-
-**双肩原则 (Two-Shoulders, constitution C4)**: 开发 = 站在现有优秀成果的肩膀上，两个方向同时着手——**肩A·开源肩**（充分调研 GitHub 上类似、相近的开源项目，≥80% 直接 clone & adapt）× **肩B·闭源肩**（最佳方案是闭源软件时，用超级逆向工具四链 REA/ReArk/rea-tools/Craft Anything 逆向破解，提取协议/格式/算法/交互，净室复刻）。两肩都穷尽、有落账 miss，才允许 from-scratch — [references/reverse-arsenal.md](references/reverse-arsenal.md) · skill: `reverse-arsenal`
 
 **Index Not Dump**: MEMORY.md is a concise index. Never store code-state facts that can drift.
 
@@ -159,12 +157,14 @@ Evaluate technical, economic, operational, and scheduling feasibility.
 - Output: `FEASIBILITY_REPORT.md`, `RISK_REGISTER.md`
 - **Skill**: `feasibility-check`
 
-### Phase 2: Shoulders Discovery (双肩: 开源 × 闭源)
-Stand on existing excellence from **both shoulders** before building — constitution **C4**; from-scratch requires a documented miss on both.
-- **Leg A · 开源肩 (GitHub OSS)**: search similar/adjacent open-source projects. Score ≥80% → clone and adapt (**缝合怪律一**: 零件必须各自世界级); 60-80% → extract patterns; <60% → Leg B or build. **Skill**: `github-discovery`
-- **Leg B · 闭源肩 (closed-source reverse)**: best-in-class is closed-source (商业软件/闭源客户端/网页服务) → 超级逆向工具四链 (REA 静态 200+ · ReArk 动态 · rea-tools 军械 · Craft Anything 315+净室复刻闭环) 逆向破解, 提取 protocol/format/algorithm/UX → clean-room `replica/` — [references/reverse-arsenal.md](references/reverse-arsenal.md). **Skill**: `reverse-arsenal`
-- Output: `GITHUB_DISCOVERY_REPORT.md` (+ Leg B: `逆向工程/<项目>/` 证据+sha256 指纹)
-- **Note (V4.0)**: research-orchestrator's `github` channel already ran → Leg A **subsumed** (reuse `RESEARCH_DOCKET/github/_all.json`); decision matrix: [references/phases.md](references/phases.md)
+### Phase 2: GitHub Discovery
+Find existing open-source solutions before building.
+- Score ≥80%: Clone and adapt — constitution **C4** 站在巨人肩膀上 (from-scratch requires a documented miss) — **缝合怪律一**: 零件必须各自世界级，缝合怪≠拼凑怪
+- Score <60%: Build from scratch
+- Output: `GITHUB_DISCOVERY_REPORT.md`
+- **Skill**: `github-discovery`
+- **Note (V4.0)**: if Idea Factory's research-orchestrator already ran its `github` channel, this phase is **subsumed** — reuse `RESEARCH_DOCKET/github/_all.json` instead of re-searching.
+- **See**: [references/phases.md](references/phases.md) for decision matrix
 
 ### Phase 2b: Skills Discovery
 Automatically discover and install skills from ecosystem.
@@ -268,7 +268,7 @@ Capture learnings and evolve Super-Skill.
 
 ## Skill Integration Matrix
 
-Super-Skill integrates 49 specialized skills. See [references/skills-matrix.md](references/skills-matrix.md) for complete mapping.
+Super-Skill integrates 48 specialized skills. See [references/skills-matrix.md](references/skills-matrix.md) for complete mapping.
 
 ### Core Skills (Always Available)
 | Skill | Purpose |
@@ -295,7 +295,6 @@ Super-Skill integrates 49 specialized skills. See [references/skills-matrix.md](
 | `design-qc` | Visual regression with sectioned screenshots (OpenWolf) |
 
 ### Phase-Specific Skills
-- **Phase 2**: `reverse-arsenal` (肩B 闭源逆向), `clash-proxy` (GitHub 访问)
 - **Phase 5-8**: `api-patterns`, `data-patterns`, `state-management`, `real-time-websockets`
 - **Phase 7-11**: `cicd-automation`, `auto-git-create`, `monitoring-observability`
 - **Phase 8-9**: `testing-automation`, `security-scanning`, `accessibility-a11y`
@@ -365,7 +364,7 @@ Before each session (max capability readiness): version check → sub-skill upgr
 | proposal | 0 (Vision) | **Proposal Approval Gate — user approves** ✋ |
 | 0 | 1 | Vision confirmed |
 | 1 | 2 | Feasibility ≥0.7 |
-| 2 | 3 | 双肩决策落账 (Leg A 复用决定 或 Leg B 逆向取证完成, miss 已记录) |
+| 2 | 3 | Build decision made |
 | 3 | 4 | Knowledge base complete |
 | 4 | 5 | **User approval** |
 | 5 | 6 | Architecture approved |
@@ -438,17 +437,13 @@ GEP_PROMPT_MAX_CHARS=50000         # Max prompt size
 | [references/research-methodology.md](references/research-methodology.md) | 调研方法论双源 — 万维钢桌研（思维密集度选源 · 五本书梯度 · 强力研读"读两遍只读两遍+笔记取代原书" · 调研式五步法"读书→采访专家→交叉点前沿→形成观点→费曼检验+专家审稿" · 想法立项+素材互链）× 何晓斌田野（六步程序 5W1H · 解剖麻雀/望远镜混合设计 · 访谈关系六原则 · 报告五步+用资料三原则"精准新"） |
 | [references/yitang-agent-forge.md](references/yitang-agent-forge.md) | 训虾派·AI 角色配置工程 — 三流派诊断（做事/养虾/训虾——养=给唯一分身攒复利，训=批量复制新角色）· IPO+文档=能力上限 · 双三角（人守审美/体系/创造力）· 口喷输入法 10%→90% · 演戏法喂文档 · 六维段位评估+配置 A/B · 民主集中会议 |
 | [references/judgment-layer.md](references/judgment-layer.md) | 判断层 (Jev×TypeSafe) — Noul/Choice/Score 三原语（类型化答案+概率）· 三铁律（免费模型优先/fail-soft/证据先行）· 周管线三位接线（S2 预筛/S3 核验/硬门）· 随身 CLI `assets/jev_ask.py`（DoD 核验/路由分诊） |
-| [references/reverse-arsenal.md](references/reverse-arsenal.md) | 超级逆向工具·双肩原则肩B手册 — 四链架构（REA 静态 200+/ReArk 动态/rea-tools 军械/Craft Anything 315+净室复刻闭环）· 目标类型路由表 · 五步 playbook · 37 实战战绩（喜鹊/WPS 排版/搜狗微信/网盘/ima/微信读书…）· 坑账（innoextract/惰性加载/ghfast 镜像/E2E 通道/appver-UA…）· 红线（授权/靶件只作数据/净室不搬源码/删除明示令） |
 | [EVOLUTION.md](EVOLUTION.md) | GEP Protocol documentation |
 | [MEMORY.md](MEMORY.md) | Knowledge persistence |
 | [CHANGELOG.md](CHANGELOG.md) | Version history |
 
 ## Sub-Skills
 
-49 specialized skills in `skills/` directory. Key sub-skills:
-
-**Shoulders (V4.2 · Two-Shoulders Doctrine):**
-- **[reverse-arsenal](skills/reverse-arsenal/SKILL.md)** - 超级逆向工具四链 (REA 静态/ReArk 动态/rea-tools 军械/Craft Anything 复刻闭环) — Phase 2 Leg B 闭源肩 + Phase 8 破壁时刻
+48 specialized skills in `skills/` directory. Key sub-skills:
 
 **Idea Factory (V4.0 front-end):**
 - **[idea-intake](skills/idea-intake/SKILL.md)** - Ambiguity scoring + Hybrid Clarification Gate
@@ -490,10 +485,12 @@ Say "Build me a task management app" → Super-Skill auto-runs Phase 0–12 with
 
 ## Version
 
-**V4.2.0** - 2026-11-24 - **双肩原则 + 超级逆向工具整合 (Reverse Arsenal)**: 开发 = 站在现有优秀成果肩膀上，两个方向同时着手——**肩A·开源肩**（GitHub 相似/相近开源项目充分调研，≥80% clone & adapt）× **肩B·闭源肩**（闭源软件逆向破解：四链 REA 静态 200+ · ReArk 动态 Frida/仿真/转储/重打包 · rea-tools 军械 10 台 · Craft Anything 315 工具+净室复刻闭环 `craft-anything-cli rebuild`；提取协议/格式/算法/交互 → `replica/` 复刻件）。NEW [references/reverse-arsenal.md](references/reverse-arsenal.md)（四链架构/目标类型路由表/五步 playbook/37 实战战绩选录/坑账/红线）+ 第 49 号子技能 [skills/reverse-arsenal](skills/reverse-arsenal/SKILL.md)；Phase 2 GitHub Discovery → **双肩发现**（Leg A/Leg B）；C4 升格双肩（两肩穷尽+documented miss 才 from-scratch）；转移门 2→3 改双肩决策落账；skills-matrix +Shoulders 组；research-orchestrator 肩B handoff。
+**V4.1.16** - 2026-09-22 - **判断层 (Jev × TypeSafe System One 深度融合)**: Super-Skill 获得随身判断原语——[judgment-layer](references/judgment-layer.md): **Noul/Choice/Score 三原语**（返回类型化答案+概率非生成文本；代码拥有工作流，模型供可编程语义常识）· **三铁律**（免费模型优先——确定性检查用代码、Jev 只占语义位 $0.0001 量级 · fail-soft——缺席降级绝不反噬主链，一键开关 env>ini>key · **证据先行**——code 组装证据、Jev 只管判断；V1→V2 铁教训：证据缺席≠模型错误，头采样假阴 0.16/标题党假阳 0.54，全文+关键词捞段后分离干净）· 周管线三位接线（**S2 材料预筛** routing：低值不进蒸馏，正 0.62-0.91/负 0.03-0.12 · **S3 manifest 核验** completion：文件是否兑现声称，正 0.80-0.95/负 0.02-0.24 · **S3 确定性硬门** verification：SKILL.md <500 行+版本脚注，违规整轮回滚）· 随身 CLI `assets/jev_ask.py`（noul 完成判定/choice 路由分诊，凭据永不入 git）· 实验先行 `automation/jev_fusion_experiments.py`（官方方法论 Run experiments before changing the implementation）。
 
-**V3.21.0–V4.1.16** - 2026-05/09 - OpenWolf (5 sub-skills + 6-hook lifecycle) → IdeaForge front-end (Approval Gate, ten× delta index) → AI-Mastery-7 → We-AIPO GEP Capsule → `clash-proxy` + `real-engineering` (47→48) → **开发宪法 V1→V2.1** ([dev-constitution](references/dev-constitution.md): **C0 复利元则** + C1–C16 + R1–R12) → **智库→Super-Skill 自学习一~六跑** (任鑫产品方法论 [renxin-ai-product-methodology] · 缝合怪 [stitching-monster] · 混沌武器库 [hundun-arsenal] · AI 原生协调层 · 调研方法论双源 [research-methodology] · 训虾派 [yitang-agent-forge] · 第 100 课 · FDE 交付范式) → **V4.1.16 判断层** ([judgment-layer](references/judgment-layer.md): Jev×TypeSafe Noul/Choice/Score 三原语 · 三铁律免费优先/fail-soft/证据先行 · 周管线三位接线 S2 预筛/S3 核验/硬门 · `assets/jev_ask.py`)。Details: [CHANGELOG.md](CHANGELOG.md).
+**V4.1.15** - 2026-09-16 - **调研方法论双源 + 训虾派角色配置工程 + FDE 交付范式 (外部智慧自学习第六跑·周度 W38)**: 04 智库五渠道新材料 6 份（1 份采集失败 skip）。新建 [research-methodology](references/research-methodology.md)——万维钢桌研（**思维密集度**=准备时间÷阅读时间 · **五本书梯度**畅销→热门→专家→硬书→前沿 · **强力研读**读两遍只读两遍+笔记写到取代原书 · **调研式五步法**读书→采访专家"你的问题你负责"→前沿=交叉点→观点允许反转→费曼检验+专家审稿 · 想法立项+素材互链外部存储）× 何晓斌田野（**六步程序 5W1H** · 解剖麻雀/望远镜混合 · **访谈关系六原则** · **报告五步**立意-定题-思路-架子-资料+用资料三原则"精准新"）。新建 [yitang-agent-forge](references/yitang-agent-forge.md)——训虾派：**配置文档=角色能力上限**（做事/养虾/训虾三流派——养=给唯一分身攒复利，训=用养出的体系批量复制）· IPO 模型 · 双三角（人守审美/体系/创造力）· **口喷输入法** 10%→90%（前提最佳实践底座）· 演戏法喂文档 · 六维段位评估+六个训练触发器+有/无配置 A/B · 民主集中会议。[ai-native-coordination](references/ai-native-coordination.md) §七补 **FDE 前沿部署交付范式**（Palantir 首创：以客户系统实际运行为交付终点 · 不是人力外包是产品研发入口 · Echo+Delta 双团队回流 · AI 压低定制成本→规模化）。wired: Idea Factory 调研读判写 · Phase 8 Agent 角色配置 · reference 表 +2 行。
+
+**V3.21.0–V4.1.14** - 2026-05/09 - OpenWolf (5 sub-skills + 6-hook lifecycle) → IdeaForge front-end (Approval Gate, ten× delta index) → AI-Mastery-7 → We-AIPO GEP Capsule → `clash-proxy` + `real-engineering` (47→48) → **开发宪法 V1→V2.1** ([dev-constitution](references/dev-constitution.md): **C0 复利元则** + C1–C16 + R1–R12 + enforcement map + ~40-project evidence; companions weaipo/pai + [cc-command-playbook](references/cc-command-playbook.md)) → **智库→Super-Skill 自学习一~五跑**: V4.1.10 任鑫产品方法论 ([renxin-ai-product-methodology](references/renxin-ai-product-methodology.md): 三圈交集+三筛/JTBD/第一天变现) · V4.1.11 缝合怪 ([stitching-monster](references/stitching-monster.md): 三缝合律/阿姆达尔瓶颈/推进四件事) · V4.1.12 混沌武器库 ([hundun-arsenal](references/hundun-arsenal.md): 六场景作战地图/13 技能卡, 647 课 3031 万字频次验证) · V4.1.13 AI 原生协调层手册 (对齐/推进/闭环 + 落地三动作 + 检查四层 + 三线复盘 + 12 槽位实证) · V4.1.14 任鑫第 100 课补蒸馏 (新能力→产品转化七条: 纸笔残留/锤子找钉子/十问扫描/视觉少样本/数字人交互/可汗式引导/版权两问)。Details: [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
-*Super-Skill V4.2.0: Idea→Product Factory — 双肩原则 (肩A GitHub 开源调研 × 肩B 超级逆向工具四链 REA/ReArk/rea-tools/Craft-Anything 净室复刻) + 开发宪法 V2.1 (C0 复利元则 + C1–C16 / R1–R12 + CC 指挥手册) + AI 原生协调层手册 (对齐/推进/闭环 + 三落地动作 + 检查四层 + 三线复盘 + FDE 交付范式) + 缝合怪工程教义 (三缝合律/瓶颈优先) + 任鑫 AI 产品方法论 (三筛选品/JTBD/第一天变现/新能力十问) + 混沌武器库 (六场景作战地图/13 技能卡) + 调研方法论双源 (思维密集度/五本书梯度/报告五步) + 训虾派角色配置工程 (文档=上限/口喷输入法/段位评估) + 判断层 (Jev×TypeSafe 三原语/免费优先·fail-soft·证据先行/周管线三位接线/jev_ask CLI) + AI-Mastery + Self-Consistency + We-AIPO Capsule + clash-proxy (API push) + real-engineering*
+*Super-Skill V4.1.16: Idea→Product Factory — 开发宪法 V2.1 (C0 复利元则 + C1–C16 / R1–R12 + CC 指挥手册) + AI 原生协调层手册 (对齐/推进/闭环 + 三落地动作 + 检查四层 + 三线复盘 + FDE 交付范式) + 缝合怪工程教义 (三缝合律/瓶颈优先) + 任鑫 AI 产品方法论 (三筛选品/JTBD/第一天变现/新能力十问) + 混沌武器库 (六场景作战地图/13 技能卡) + 调研方法论双源 (思维密集度/五本书梯度/报告五步) + 训虾派角色配置工程 (文档=上限/口喷输入法/段位评估) + 判断层 (Jev×TypeSafe 三原语/免费优先·fail-soft·证据先行/周管线三位接线/jev_ask CLI) + AI-Mastery + Self-Consistency + We-AIPO Capsule + clash-proxy (API push) + real-engineering*

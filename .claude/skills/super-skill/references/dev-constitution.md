@@ -96,17 +96,9 @@ the one resource a small team cannot buy back — time. **开工前先吃透存�
 现有开发成果全面了解熟悉，为不重复造轮子做好准备" — this applies to the author's own
 past projects as much as to GitHub.
 
-*V4.2 双肩原则 (Two-Shoulders)*: the giants have **two shoulders** — exhaust both before
-claiming a documented miss: **肩A·开源肩** (GitHub similar/adjacent OSS research, ≥80%
-clone & adapt) × **肩B·闭源肩** (best-in-class is closed-source → reverse it with the
-four chains REA/ReArk/rea-tools/Craft-Anything: extract protocol/format/algorithm/UX,
-then clean-room replica; 逆向=只读理解, 复刻=净室独立实现不搬源码). Playbook:
-[reverse-arsenal.md](reverse-arsenal.md).
-
 *V2 evidence*:
 - **三级借用** (from OpenClaw practice): 设计纪律照抄 · 协议层参考实现 · 伴生网关可逆共存 — borrow maximally, but a giant's shoulders is not a giant's地基.
 - **逆向工程也是站在巨人肩上** (read-only): 秘塔上传端点由 service-worker 抓包逆向 (GCBrain) · RE-Factory 38 端点 · Linzhu-Auto 28 端点/100 次压测 99% — 逆向用于理解协议，不越 R7/R8 红线。
-- **肩B 战绩 (V4.2 入账)**: 站内 37 逆向战役 — 喜鹊标书 (Tauri+Web 483 模块明文→复刻站) · WPS AI 排版 (AES 破城 12/12 模板) · 搜狗微信 (四段纯 HTTP 链) · 百度网盘 (bdn CLI 163 单测) · ima 收割+上传 · 微信读书 app 域通道 · std-samr 国标免登录全链 · 七渠道 API 化 — 逆向→协议表→纯 HTTP 复刻件→实测验收是验证过的能力获取通道。
 - **选型必须实测成矩阵**: RSS-Auto 对 16 条"名称→文章链接"路线全景实测后排除并存档结论; 免费模型必须 `probe` 打点验证才入白名单; Fund-Fortune 数据源选型表逐候选 ✅/❌ (efinance "已吸收其端点后弃用——不符限速红线")。实测矩阵（√/×）是唯一可信的选型语言。
 
 ## 丙部 — 技术方案宪法 (Technical-Plan Articles)
@@ -221,7 +213,7 @@ AI 回答**原封不动入正文，只排版不删减不扩写**；课程库 Exc
 | C1 hardest problem | Idea Factory `proposal-forge` **ten× delta index** — falsifiable 10× gate kills incremental ideas; scorecard verdict gate |
 | C2 boldness | Phase 0 Visionary Elevation (anti-consensus design) + idea-intake must not pre-shrink |
 | C3 world-best & landable | Phase 2 GitHub Discovery + research-orchestrator gap analysis before the Proposal Approval Gate |
-| C4 giants' shoulders | Phase 2 **双肩发现**: Leg A score ≥80% → clone & adapt; Leg B closed-source → reverse-arsenal 四链取证→净室复刻; from-scratch requires a documented miss on both; 选型/逆向实测矩阵入 KNOWLEDGE_BASE |
+| C4 giants' shoulders | Phase 2: score ≥80% → **clone and adapt** is the default; from-scratch requires a documented miss; 选型/逆向实测矩阵入 KNOWLEDGE_BASE |
 | C5 optimal solution | Phase 5 architecture + ADR discipline (3-part test) + 语义验证记录 |
 | C6 command WHAT | Idea intake & requirement docs: 需求+验收标准，不写过程指令 |
 | C7 approved before code | **Proposal Approval Gate** (interaction point #3): 未批准不写一行业务代码 |

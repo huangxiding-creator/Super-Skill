@@ -70,4 +70,3 @@ RESEARCH_DOCKET/
 
 - **Consumes**: [idea-intake](../idea-intake/SKILL.md) `IDEA_SEED.md`
 - **Feeds**: [proposal-forge](../proposal-forge/SKILL.md) reads `RESEARCH_DOCKET/**/_all.json` + `RESEARCH_DIGEST.md`
-- **Shoulder-B handoff (V4.2)**: gap analysis shows best-in-class is closed-source → hand off to [reverse-arsenal](../reverse-arsenal/SKILL.md) (Phase 2 Leg B: four-chain reverse → protocol/format/algorithm → clean-room replica)
