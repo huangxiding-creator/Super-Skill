@@ -1,6 +1,6 @@
 # Super-Skill Integration Matrix
 
-## 48 Specialized Skills
+## 49 Specialized Skills
 
 ### Core Skills (Always Available)
 
@@ -103,6 +103,12 @@
 |-------|---------|-------------|
 | `search-indexing` | Elasticsearch/pgvector | Phase 5, 8 |
 | `prompt-engineering` | CoT/Structured output | All phases |
+
+### Shoulders Skills (V4.2 — Two-Shoulders Doctrine)
+
+| Skill | Purpose | Phase Usage |
+|-------|---------|-------------|
+| `reverse-arsenal` | 超级逆向工具四链: REA static (200+ MCP tools) / ReArk dynamic (package triage, Frida, emulation, dump, repack+sign) / rea-tools arsenal (ghidra/jdk/adb/7zip/innoextract/upx/ffdec/pwntools) / Craft Anything (315 tools + clean-room rebuild loop); closed-source protocol/format/algorithm/UX extraction → clean-room `replica/` | Phase 2 Leg B; Phase 8 closed-source blockers |
 
 ### Discovery Skills
 
