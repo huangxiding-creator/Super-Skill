@@ -27,6 +27,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **[skills/reverse-arsenal/SKILL.md](skills/reverse-arsenal/SKILL.md)**: 决策树、五链一句话卡、第 0 步同步；reark 工具名改全名 `mcp__reark__reark_summarize_package`。
 - 实测依据：站内 `逆向工程/leanrea/INTEGRATION.md` 与技能 `references/port-map.md`（同一操作对照：REA `binary_overview` 104.8 秒 / E 链 `rev-pe` 0.62 秒；REA `analyze_javascript_application` 324 秒 / `rev-asar` 5.0 秒；两名独立复核代理两轮照文档走通）。
 
+### Changed — 2026-12-03 肩B 跟进：REA 升 7.0.0（已启用）
+
+- **[references/reverse-arsenal.md](references/reverse-arsenal.md)** 与 **[skills/reverse-arsenal/SKILL.md](skills/reverse-arsenal/SKILL.md)**：A 链改为 REA v7.0.0（274 工具、定义 433KB），写入它的三条调用约定（默认摘要 / retained-evidence 串联 / Windows 上只认原生 PE）；C 链登记为 REA 7 新增的 Ghidra 12.2、JDK 25、jadx 0.8.0；坑账把「侧装未启用」改为启用记录，并新增「REA 的 Ghidra 通道在 Windows 上只认原生 PE」。
+- 依据：站内实录 §5、`port-map.md` 第八节（四样链式前提、切换前的同参对比、阻断项与解法、回滚办法）。
+
 ## [4.1.16] - 2026-09-22
 
 ### Added — 判断层：Jev × TypeSafe System One 深度融合 (experiment-first integration)

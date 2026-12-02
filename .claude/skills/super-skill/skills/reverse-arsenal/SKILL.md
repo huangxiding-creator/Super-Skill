@@ -24,9 +24,9 @@ description: 超级逆向工具五链（E 链 leanrea 快路：零 MCP 的纯命
 | 链 | 入口 | 干什么 |
 |---|---|---|
 | **E leanrea 快路** | 技能 `leanrea`：`. /e/AI-Station/.claude/skills/leanrea/bin/rev-env.sh` | **零 MCP**，2–6 秒盘点：PE/ELF 头·导入·导出·签名·.NET、Go 依赖、Electron 入口·IPC·域名、字符串（含中文 UTF-16）。**先走它** |
-| A REA 静态 | `mcp__rea__*` | 伪代码/xrefs/web bundle 深钻（碰函数就要等 Ghidra：小 DLL 约 105 秒） |
+| A REA 静态 | `mcp__rea__*`（v7.0.0） | 原生 PE 的伪代码/xrefs、web bundle、Android 类深钻。碰函数首次要等 Ghidra（小 DLL 约 96 秒）；默认只回摘要，要事实加 `detail: "complete"`；两步串联用同会话的 retained-evidence 引用；ELF / Mach-O / wasm 交 Craft |
 | B ReArk 动态 | `mcp__reark__*` + GUI | 包体检/Frida/仿真/内存转储/重打包签名 |
-| C rea-tools | `E:\AI-Station\rea-tools\` | ghidra/jdk21/adb/7zip/innoextract/upx/ffdec/pwntools/mingw64/ripgrep |
+| C rea-tools | `E:\AI-Station\rea-tools\` | ghidra 12.2 / jdk25 / jadx 0.8.0（REA 7）与 ghidra 12.1.4 / jdk21 / jadx 0.7.1（旧版、Craft）/ adb / 7zip / upx / pwntools / mingw64 / ripgrep |
 | D Craft Anything | `mcp__craft__*` | 全域调查 + `craft-anything-cli rebuild` 净室复刻闭环 |
 
 ReArk 换靶：靶件绝对路径写 `E:\AI-Station\reark\target.txt` 首行 → `/mcp` 重连（启动器已带协议版本协商垫片）。
