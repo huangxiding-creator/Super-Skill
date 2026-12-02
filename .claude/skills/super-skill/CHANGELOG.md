@@ -20,6 +20,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `SKILL.md`: frontmatter V4.2 + 双肩; Core Philosophy +双肩原则段; Phase 2 双腿重写; Phase-Specific Skills +Phase 2 行; Sub-Skills +Shoulders 组; Reference Files +reverse-arsenal 行; 版本史 V4.2.0 块 (V4.1.15/16 并入区间行); footer → V4.2.0 (body 499 行, <500 预算)。
 - 全局安装同步 + 源仓 push + 网盘增量备份 (本次交付链)。
 
+### Changed — 2026-12-02 肩B 增补：超级逆向工具 v3 · 五链（不改版本号，主 SKILL.md 未动）
+
+- **E 链 leanrea 快路**（aicodeking/leanrea @09ba4aa0，MIT，站内 Windows 适配）：零 MCP、不联网、只读的纯命令行首招（`rev-inventory` / `rev-asar` / `rev-go` / `rev-strings`），2–6 秒出盘点。技能在站内项目 `.claude/skills/leanrea/`（不随 Super-Skill 分发）；本仓只记入口与用法。
+- **[references/reverse-arsenal.md](references/reverse-arsenal.md)**: 四链→五链（E 链在前）；路由表加「快路首招」列；playbook 加第 0 步；坑账 +5（reark 协议版本根因已修 · REA「第一眼」很贵的实测数 · REA 7.0.0 侧装未启用 · Windows 写命令三坑 · 技能文档别把命令放表格）。
+- **[skills/reverse-arsenal/SKILL.md](skills/reverse-arsenal/SKILL.md)**: 决策树、五链一句话卡、第 0 步同步；reark 工具名改全名 `mcp__reark__reark_summarize_package`。
+- 实测依据：站内 `逆向工程/leanrea/INTEGRATION.md` 与技能 `references/port-map.md`（同一操作对照：REA `binary_overview` 104.8 秒 / E 链 `rev-pe` 0.62 秒；REA `analyze_javascript_application` 324 秒 / `rev-asar` 5.0 秒；两名独立复核代理两轮照文档走通）。
+
 ## [4.1.16] - 2026-09-22
 
 ### Added — 判断层：Jev × TypeSafe System One 深度融合 (experiment-first integration)
