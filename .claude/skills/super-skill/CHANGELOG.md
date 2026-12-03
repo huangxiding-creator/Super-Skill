@@ -32,6 +32,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **[references/reverse-arsenal.md](references/reverse-arsenal.md)** 与 **[skills/reverse-arsenal/SKILL.md](skills/reverse-arsenal/SKILL.md)**：A 链改为 REA v7.0.0（274 工具、定义 433KB），写入它的三条调用约定（默认摘要 / retained-evidence 串联 / Windows 上只认原生 PE）；C 链登记为 REA 7 新增的 Ghidra 12.2、JDK 25、jadx 0.8.0；坑账把「侧装未启用」改为启用记录，并新增「REA 的 Ghidra 通道在 Windows 上只认原生 PE」。
 - 依据：站内实录 §5、`port-map.md` 第八节（四样链式前提、切换前的同参对比、阻断项与解法、回滚办法）。
 
+### Changed — 2026-12-03 肩B 第三批复核后的修订（事实更正，不改版本号，主 SKILL.md 未动）
+
+- **[references/reverse-arsenal.md](references/reverse-arsenal.md)**：① A 链那条「不能把回复整份内联」改为「整份内联只对不超过 1024 个元素的小结果可行」（与 REA 源码 `DEFAULT_MCP_MAX_INPUT_ELEMENTS = 1_024` 一致）；② 路由表：Android 深钻由并不存在的「`android_*`」改为具体工具名，.NET 深钻改为 Craft 的 `managed_assembly_show` / `managed_members_list`（`managed_ilspy_decompile` 站内没装 ilspycmd），「游戏/固件/Apple/wasm 无快路」拆成两行（wasm 有快路）；③ E 链耗时口径由「2–6 秒」改为「小文件约 3 秒、几十 MB 的靶 4–15 秒」（1203 两人实测）；④ 坑账「Git Bash 的管道慢 20–80 倍」更正为「慢的是 GNU `strings`，不是管道」；⑤ 部署账注明命令行启动器 `rea.cmd` 强制自带环境。
+- **[skills/reverse-arsenal/SKILL.md](skills/reverse-arsenal/SKILL.md)**：封面「REA 静态 207 工具」改为 274；E 链耗时口径同上。
+- 依据：站内技能 `references/port-map.md` 第九节（第三批复核：未测路由行 8 条 + 文档事实核对 15 条 + GitHub 调研补课 30 条，均经换人对抗复核）。
+- 同日 GitHub 调研补课的两条登记：上游 REA 在 Windows 上只认原生 PE 的出处（rea #5243、docs PR #14097）；已存在的同类移植（fork `alwaysmy/leanrea-win`、未合入的 PR #8「leanrea-linux」，都没有工具本体，站内版不照抄）。
+
 ## [4.1.16] - 2026-09-22
 
 ### Added — 判断层：Jev × TypeSafe System One 深度融合 (experiment-first integration)
