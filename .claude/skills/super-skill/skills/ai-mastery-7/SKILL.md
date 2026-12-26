@@ -23,7 +23,7 @@ This sub-skill is the **integrative layer** that binds existing Super-Skill mech
 | # | Discipline | Super-Skill mechanism | Type |
 |---|-----------|----------------------|------|
 | 1 | Let AI teach you how to use itself | this skill's **onboarding dialog** | protocol |
-| 2 | Domain onboarding via knowledge-base Q&A | Phase 3 KB + `continuous-learning-v2` | existing |
+| 2 | Domain onboarding via knowledge-base Q&A | Phase 3 KB + `memory-pipeline` | existing |
 | 3 | Understand history → understand "why" | `rationale_mining.py` (below) | **new tool** |
 | 4 | Weekly retrospective from work logs | `weekly_retrospective.py` (below) | **new tool** |
 | 5 | Plan before code | Phase 4 gate + `brainstorming` | existing |
@@ -44,7 +44,7 @@ Protocol (onboarding dialog, run once per new user/project):
 When entering a new codebase/domain, **don't read everything — ask the knowledge base**.
 
 - Super-Skill builds this in Phase 3 (`KNOWLEDGE_BASE/` + `SCHEMAS.md`).
-- For an existing repo, point `continuous-learning-v2` at it and ask: "how is X used? how did concept Y land in practice? where is method Z instantiated?"
+- For an existing repo, point `memory-pipeline` at it and ask: "how is X used? how did concept Y land in practice? where is method Z instantiated?"
 - **No KB yet?** Build one first — let the agent harvest the domain's core references, then query it. Anthropic compresses new-hire onboarding from 2–3 weeks to 2–3 days this way.
 
 ### Discipline 3 — Understand history to understand "why"  *(new tool)*
@@ -113,4 +113,4 @@ Both are pure-stdlib, offline, deterministic. Tests: `scripts/test_ai_mastery.py
 ## See also
 
 - Full mapping + source attribution: [references/ai-mastery.md](../../references/ai-mastery.md)
-- Related skills: `brainstorming` (D5), `verification-gate` (D6), `memory-pipeline` + `cerebrum` (D7), `continuous-learning-v2` (D2), `post-run-evolution` (D4 session-level).
+- Related skills: `brainstorming` (D5), `verification-gate` (D6), `memory-pipeline` + `cerebrum` (D2, D7), `post-run-evolution` (D4 session-level).

@@ -99,7 +99,7 @@ When best-in-class is closed-source (commercial app / closed client / web servic
 - Five steps: 首诊(秒级体检) → 静态深钻 → 动态验证 → 净室复刻 → 证据归档(`逆向工程/<项目>/` + sha256)
 
 ### Output Artifacts
-- `GITHUB_DISCOVERY_REPORT.md` - Leg A findings
+- `GITHUB_DISCOVERY_REPORT.md` - Leg A findings **plus the two lines the gate checks**: `Leg A decision: clone|extract|miss — reason` and `Leg B decision: reverse|not-needed|miss — reason`
 - `CLONE_DECISION.md` - Build/Clone decision (must state both-shoulder miss if from-scratch)
 - Leg B: `逆向工程/<项目>/REVERSE_FINDINGS.md` - protocol table + fingerprints + pitfalls
 
@@ -145,7 +145,9 @@ Build comprehensive domain knowledge for the project.
 - `API_REFERENCE.md` - API documentation
 
 ### Skills Used
-- `continuous-learning-v2` - Knowledge capture
+- `get-api-docs` - Library and API docs
+- `real-engineering` - `CONTEXT.md` glossary (`context_lint.py`)
+- `memory-pipeline` - Knowledge capture
 
 ---
 

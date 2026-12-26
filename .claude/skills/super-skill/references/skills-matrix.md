@@ -1,6 +1,6 @@
 # Super-Skill Integration Matrix
 
-## 49 Specialized Skills
+## 51 Specialized Skills
 
 ### Core Skills (Always Available)
 
@@ -108,7 +108,9 @@
 
 | Skill | Purpose | Phase Usage |
 |-------|---------|-------------|
-| `reverse-arsenal` | 超级逆向工具四链: REA static (200+ MCP tools) / ReArk dynamic (package triage, Frida, emulation, dump, repack+sign) / rea-tools arsenal (ghidra/jdk/adb/7zip/innoextract/upx/ffdec/pwntools) / Craft Anything (315 tools + clean-room rebuild loop); closed-source protocol/format/algorithm/UX extraction → clean-room `replica/` | Phase 2 Leg B; Phase 8 closed-source blockers |
+| `github-discovery` | 肩A: search, verify, score open-source projects; record both shoulder decisions | Phase 2 Leg A |
+| `feasibility-check` | CC-FPS score with evidence cap and weakest-link floor (`cc_fps.py`) | Phase 1 |
+| `reverse-arsenal` | 超级逆向工具六链 (+ E leanrea / F zword 快路): 四链: REA static (200+ MCP tools) / ReArk dynamic (package triage, Frida, emulation, dump, repack+sign) / rea-tools arsenal (ghidra/jdk/adb/7zip/innoextract/upx/ffdec/pwntools) / Craft Anything (315 tools + clean-room rebuild loop); closed-source protocol/format/algorithm/UX extraction → clean-room `replica/` | Phase 2 Leg B; Phase 8 closed-source blockers |
 
 ### Discovery Skills
 
@@ -149,12 +151,12 @@ IF i18n_required → internationalization-i18n
 ## External Skill Dependencies
 
 ### Required External Skills
+`feasibility-check` and `github-discovery` are bundled since V5.2 (Phase 1 and Phase 2 Leg A); Phase 3 uses the bundled
+`get-api-docs`, `real-engineering` and `memory-pipeline`.
+
 | Skill | Source | Install Command |
 |-------|--------|-----------------|
 | `ai-native-vision` | Vercel Labs | `npx skills add ai-native-vision` |
-| `feasibility-check` | Vercel Labs | `npx skills add feasibility-check` |
-| `github-discovery` | Vercel Labs | `npx skills add github-discovery` |
-| `continuous-learning-v2` | Vercel Labs | `npx skills add continuous-learning-v2` |
 | `capability-evolver` | Vercel Labs | `npx skills add capability-evolver` |
 | `skill-version-manager` | Vercel Labs | `npx skills add skill-version-manager` |
 

@@ -1,6 +1,6 @@
 ---
 name: cognitive-modes
-description: Six cognitive modes for AI development from Y Combinator CEO Garry Tan. TRIGGER when users need different perspectives: product vision, architecture review, paranoid code review, release automation, browser testing, or retrospectives. Modes: CEO (10-star vision), Eng Manager (architecture), Paranoid Reviewer (bugs), Release Engineer (ship), QA Engineer (browser automation), Engineering Manager (retrospectives).
+description: "Six cognitive modes for AI development from Y Combinator CEO Garry Tan. TRIGGER when users need different perspectives: product vision, architecture review, paranoid code review, release automation, browser testing, or retrospectives. Modes: CEO (10-star vision), Eng Manager (architecture), Paranoid Reviewer (bugs), Release Engineer (ship), QA Engineer (browser automation), Engineering Manager (retrospectives)."
 ---
 
 # Cognitive Modes for AI Development
@@ -304,7 +304,7 @@ Act as an Engineering Manager running a retro:
 | Paranoid Reviewer | Phase 8, 9 | systematic-debugging, security-scanning |
 | Release Engineer | Phase 7, 11 | auto-git-create, cicd-automation |
 | QA Engineer | Phase 9 | testing-automation, accessibility-a11y |
-| Eng Manager Retro | Phase 12 | darwin-evolution, continuous-learning-v2 |
+| Eng Manager Retro | Phase 12 | darwin-evolution, memory-pipeline |
 
 ## Quick Reference
 

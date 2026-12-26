@@ -13,22 +13,9 @@ from datetime import datetime
 from pathlib import Path
 
 
-# Required nested skills
-REQUIRED_SKILLS = [
-    "feasibility-check",
-    "github-discovery",
-    "continuous-learning-v2",
-    "skill-version-manager",
-    "self-evolving-skill",
-    "ralph-loop",
-    "tdd-workflow",
-    "security-review",
-    "code-review",
-    "refactor-clean",
-]
-
-# Skill directory
-SKILLS_DIR = Path.home() / ".claude" / "skills"
+# The sub-skills that ship with Super-Skill (always the real list, never a hand-kept one)
+SKILLS_DIR = Path(__file__).resolve().parent.parent / "skills"
+REQUIRED_SKILLS = sorted(d.name for d in SKILLS_DIR.iterdir() if d.is_dir()) if SKILLS_DIR.is_dir() else []
 
 
 def get_skill_version(skill_name: str) -> dict:
@@ -135,16 +122,13 @@ def rollback_to_snapshot(project_dir: Path, snapshot_name: str):
         list_snapshots(project_dir)
         sys.exit(1)
 
-    # TODO: Implement actual rollback logic
-    # This would involve:
-    # - Restoring files from snapshot
-    # - Reverting git commits
-    # - Restoring database state
-    # - Reconfiguring tools
-
-    print(f"\n✓ Rolled back to snapshot: {snapshot_name}")
-    print(f"  Timestamp: {json.load(open(snapshot_path / 'metadata.json'))['timestamp']}")
-    print(f"\nNote: Full rollback implementation requires project-specific configuration.")
+    # A snapshot stores metadata only, no file contents: say so instead of reporting success.
+    meta = json.loads((snapshot_path / "metadata.json").read_text(encoding="utf-8"))
+    print(f"NOT rolled back: {snapshot_name} ({meta['timestamp']}) records skill versions, not files.",
+          file=sys.stderr)
+    print("Nothing was changed. Restore files with git: `git log --oneline` then `git checkout <commit> -- <path>`.",
+          file=sys.stderr)
+    sys.exit(3)
 
 
 def main():

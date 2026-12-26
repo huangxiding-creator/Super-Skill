@@ -1,6 +1,6 @@
 ---
 name: reverse-arsenal
-description: 超级逆向工具六链（E 链 leanrea 快路：零 MCP 的纯命令行首招 / F 链 zword 函数级快路：伪代码·调用者·交叉引用·两版 diff，零 MCP 单条秒级 / REA 静态 274 工具：第二意见 / ReArk 动态：Frida·仿真·转储·重打包 / rea-tools 军械库 / Craft Anything 323 工具+净室复刻闭环）。双肩原则·肩B：当同类最佳方案是闭源软件，逆向破解提取协议/格式/算法/交互，净室复刻为 replica/ 件。TRIGGER: 开发中被闭源壁垒挡住、要理解闭源软件如何工作、协议/格式逆向、无开源等价物、竞品闭源拆解、"逆向破解"、"复刻"。DO NOT TRIGGER: 未获用户明示授权的第三方商业软件破解、有 ≥80% 匹配开源件可直接复用（走肩A clone & adapt）。
+description: '超级逆向工具六链（E 链 leanrea 快路：零 MCP 的纯命令行首招 / F 链 zword 函数级快路：伪代码·调用者·交叉引用·两版 diff，零 MCP 单条秒级 / REA 静态 274 工具：第二意见 / ReArk 动态：Frida·仿真·转储·重打包 / rea-tools 军械库 / Craft Anything 323 工具+净室复刻闭环）。双肩原则·肩B：当同类最佳方案是闭源软件，逆向破解提取协议/格式/算法/交互，净室复刻为 replica/ 件。TRIGGER: 开发中被闭源壁垒挡住、要理解闭源软件如何工作、协议/格式逆向、无开源等价物、竞品闭源拆解、"逆向破解"、"复刻"。DO NOT TRIGGER: 未获用户明示授权的第三方商业软件破解、有 ≥80% 匹配开源件可直接复用（走肩A clone & adapt）。'
 ---
 
 # reverse-arsenal — 双肩原则·肩B（闭源肩）作战卡

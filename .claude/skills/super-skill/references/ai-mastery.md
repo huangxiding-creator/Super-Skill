@@ -17,7 +17,7 @@ for the disciplines that are prompts rather than scripts.
 | # | Discipline (Boris) | Super-Skill mechanism | Status before V4.1 | V4.1 change |
 |---|-------------------|----------------------|-------------------|-------------|
 | 1 | Let AI teach you how to use itself | onboarding dialog | gap | **protocol added** (ai-mastery-7) |
-| 2 | Domain onboarding via KB Q&A | Phase 3 KB · `continuous-learning-v2` | exists | documented |
+| 2 | Domain onboarding via KB Q&A | Phase 3 KB · `memory-pipeline` | exists | documented |
 | 3 | Understand history → understand "why" | git-as-experiment-tracker | gap | **`rationale_mining.py`** added |
 | 4 | Weekly retrospective from logs | `post-run-evolution` (session) · `extract_log.js` | gap (week-level) | **`weekly_retrospective.py`** added |
 | 5 | Plan before code | Phase 4 gate · `brainstorming` | exists | reinforced as guardrail |
